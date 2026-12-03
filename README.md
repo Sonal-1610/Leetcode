@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sonal-1610/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sonal-1610/Leetcode/tree/master/0035-search-insert-position) |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
 | [0239-sliding-window-maximum](https://github.com/Sonal-1610/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/Sonal-1610/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Sonal-1610/Leetcode/tree/master/0724-find-pivot-index) |
@@ -65,11 +66,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sonal-1610/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
 | [0904-fruit-into-baskets](https://github.com/Sonal-1610/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sonal-1610/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sonal-1610/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 ## Design
 |  |
@@ -87,4 +90,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Sonal-1610/Leetcode/tree/master/0206-reverse-linked-list) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sonal-1610/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
